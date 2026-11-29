@@ -38,7 +38,7 @@
 <td width="25%" align="center"><strong>6</strong><br /><sub>Repositories</sub></td>
 <td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
 <td width="25%" align="center"><strong>3</strong><br /><sub>Followers</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Following</sub></td>
+<td width="25%" align="center"><strong>5</strong><br /><sub>Following</sub></td>
 </tr>
 </table>
 <!--STATS:END-->
@@ -54,14 +54,14 @@
 
 <!--PROJECTS:START-->
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=abc-ale&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281316780%3Fu%3D337c0e155359436b07fbf08f10e97554b14f8778%26v%3D4&repos=abc-ale%2FBruma-DB%2Cabc-ale%2FContigo&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=abc-ale&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281316780%3Fu%3D337c0e155359436b07fbf08f10e97554b14f8778%26v%3D4&repos=abc-ale%2FBruma-DB%2Cabc-ale%2FContigo&v=recruiter-projects-1&mode=dark" width="100%" alt="Selected projects" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=abc-ale&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281316780%3Fu%3D5b6134ec670b72ce7ccb7ec982682db76ac754a9%26v%3D4&repos=abc-ale%2FGENLOGS-BACKEND%2Cabc-ale%2FGENLOGS-FRONTEND%2Cabc-ale%2FCoockly&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=abc-ale&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281316780%3Fu%3D5b6134ec670b72ce7ccb7ec982682db76ac754a9%26v%3D4&repos=abc-ale%2FGENLOGS-BACKEND%2Cabc-ale%2FGENLOGS-FRONTEND%2Cabc-ale%2FCoockly&v=recruiter-projects-1&mode=dark" width="100%" alt="Selected projects" />
 </picture>
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/abc-ale/Bruma-DB">Bruma-DB</a></h3><p>Proyecto de base de datos 2</p><p><sub>HTML · ⭐ 0</sub></p></td>
 <td width="33%" valign="top"><h3><a href="https://github.com/abc-ale/Contigo">Contigo</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/abc-ale/Bruma-DB">Bruma-DB</a></h3><p>Proyecto de base de datos 2</p><p><sub>HTML · ⭐ 0</sub></p></td>
 </tr>
 </table>
 <!--PROJECTS:END-->

@@ -1,52 +1,114 @@
-## Open-source maintainer
+<div align="center">
+
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · abc-ale</sub></p>
+<h1>Alelhy Yutzary Chacaltana Siguas</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
+
+<p><a href="https://github.com/abc-ale">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/281316780?u=5b6134ec670b72ce7ccb7ec982682db76ac754a9&amp;v=4" width="180" alt="Alelhy Yutzary Chacaltana Siguas GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
+
+<h2>What teams can evaluate quickly</h2>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · HTML · TypeScript · Java</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>6 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>549 contributions · 51 active days</p></td>
+</tr>
+</table>
+
+<p><sub>Building useful software and sharing the work in public.</sub></p>
+
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>6</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>549</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>3</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=abc-ale&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281316780%3Fu%3D825ea8aa4cf7f40aca0413caaec031eaa82253d9%26v%3D4" alt="abc-ale hero visual" />
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=abc-ale"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=abc-ale&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281316780%3Fu%3D5b6134ec670b72ce7ccb7ec982682db76ac754a9%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=abc-ale&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281316780%3Fu%3D5b6134ec670b72ce7ccb7ec982682db76ac754a9%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Alelhy Yutzary Chacaltana Siguas GitHub proof metrics" />
+</picture></a>
 </p>
 
-**Alelhy** · Open-source maintainer
+<h2>Selected work</h2>
 
-## How I contribute
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=abc-ale&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281316780%3Fu%3D5b6134ec670b72ce7ccb7ec982682db76ac754a9%26v%3D4&repos=abc-ale%2Fabc-ale%2Cabc-ale%2FBruma-DB%2Cabc-ale%2FContigo&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=abc-ale&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281316780%3Fu%3D5b6134ec670b72ce7ccb7ec982682db76ac754a9%26v%3D4&repos=abc-ale%2Fabc-ale%2Cabc-ale%2FBruma-DB%2Cabc-ale%2FContigo&v=recruiter-projects-1&mode=dark" width="100%" alt="Alelhy Yutzary Chacaltana Siguas selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/abc-ale/abc-ale">abc-ale</a></h3>
+<p>A selected public project.</p>
+<p><sub>⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/abc-ale/abc-ale">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
-> Building useful things and learning in public.
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/abc-ale/Bruma-DB">Bruma-DB</a></h3><p>Proyecto de base de datos 2</p><p><sub>HTML · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/abc-ale/Contigo">Contigo</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+</tr>
+</table>
 
-- 👥 **3** followers · **4** following
-
-**Open to:** thoughtful collaboration and useful open source
-
-## Projects I care for
-
-- [abc-ale](https://github.com/abc-ale/abc-ale) — open source · 0 stars
-- [Bruma-DB](https://github.com/abc-ale/Bruma-DB) — HTML · 0 stars
-
-## Maintainer toolkit
-
-<p><code>abc-ale@github:~$ toolbox --list</code></p>
+<h2>Technical toolkit</h2>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=abc-ale&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281316780%3Fu%3D825ea8aa4cf7f40aca0413caaec031eaa82253d9%26v%3D4&style=terminal" alt="abc-ale stack visual" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=abc-ale&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281316780%3Fu%3D5b6134ec670b72ce7ccb7ec982682db76ac754a9%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=abc-ale&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281316780%3Fu%3D5b6134ec670b72ce7ccb7ec982682db76ac754a9%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Alelhy Yutzary Chacaltana Siguas technology stack" />
+</picture>
 </p>
 
-## Community notes
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>40% of public code</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>35% of public code</sub></td>
+<td width="20%" align="center"><strong>Java</strong><br /><sub>17% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>4% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>3% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/highlights?username=abc-ale&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281316780%3Fu%3D825ea8aa4cf7f40aca0413caaec031eaa82253d9%26v%3D4" alt="abc-ale highlights visual" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=abc-ale&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281316780%3Fu%3D5b6134ec670b72ce7ccb7ec982682db76ac754a9%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=abc-ale&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281316780%3Fu%3D5b6134ec670b72ce7ccb7ec982682db76ac754a9%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Alelhy Yutzary Chacaltana Siguas contribution activity" />
+</picture>
 </p>
 
-<p><b>Alelhy</b> is shipping 2 public projects with 0 stars of proof.</p>
+<hr />
 
-## Contribution trail
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/abc-ale">GitHub</a></td>
+</tr>
+</table>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=abc-ale&theme=zen" alt="abc-ale contribution activity" />
-</p>
-
-## Contribute together
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=abc-ale&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281316780%3Fu%3D825ea8aa4cf7f40aca0413caaec031eaa82253d9%26v%3D4" alt="abc-ale social visual" />
-</p>
-
-<a href="https://github.com/abc-ale">GitHub</a>
-
-<p align="center"><sub>Alelhy · Maintainer profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center"><sub>Alelhy Yutzary Chacaltana Siguas · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=abc-ale">GitSkins</a></sub></p>

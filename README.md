@@ -32,14 +32,16 @@
 
 <h2>Proof at a glance</h2>
 
+<!--STATS:START-->
 <table width="100%">
 <tr>
 <td width="25%" align="center"><strong>6</strong><br /><sub>Repositories</sub></td>
 <td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>552</strong><br /><sub>Contributions</sub></td>
 <td width="25%" align="center"><strong>3</strong><br /><sub>Followers</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Following</sub></td>
 </tr>
 </table>
+<!--STATS:END-->
 
 <p align="center">
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=abc-ale"><picture>
@@ -50,22 +52,11 @@
 
 <h2>Selected work</h2>
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
+<!--PROJECTS:START-->
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=abc-ale&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281316780%3Fu%3D337c0e155359436b07fbf08f10e97554b14f8778%26v%3D4&repos=abc-ale%2Fabc-ale%2Cabc-ale%2FBruma-DB%2Cabc-ale%2FContigo&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=abc-ale&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281316780%3Fu%3D337c0e155359436b07fbf08f10e97554b14f8778%26v%3D4&repos=abc-ale%2Fabc-ale%2Cabc-ale%2FBruma-DB%2Cabc-ale%2FContigo&v=recruiter-projects-1&mode=dark" width="100%" alt="Alelhy Yutzary Chacaltana Siguas selected projects" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=abc-ale&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281316780%3Fu%3D337c0e155359436b07fbf08f10e97554b14f8778%26v%3D4&repos=abc-ale%2FBruma-DB%2Cabc-ale%2FContigo&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=abc-ale&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281316780%3Fu%3D337c0e155359436b07fbf08f10e97554b14f8778%26v%3D4&repos=abc-ale%2FBruma-DB%2Cabc-ale%2FContigo&v=recruiter-projects-1&mode=dark" width="100%" alt="Selected projects" />
 </picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/abc-ale/abc-ale">abc-ale</a></h3>
-<p>A selected public project.</p>
-<p><sub>⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/abc-ale/abc-ale">Read the repository →</a></p>
-</td>
-</tr>
-</table>
 
 <table width="100%">
 <tr>
@@ -73,6 +64,7 @@
 <td width="33%" valign="top"><h3><a href="https://github.com/abc-ale/Contigo">Contigo</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
 </tr>
 </table>
+<!--PROJECTS:END-->
 
 <h2>Technical toolkit</h2>
 
@@ -92,15 +84,6 @@
 <td width="20%" align="center"><strong>CSS</strong><br /><sub>3% of public code</sub></td>
 </tr>
 </table>
-
-<h2>Consistency signal</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=abc-ale&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281316780%3Fu%3D337c0e155359436b07fbf08f10e97554b14f8778%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=abc-ale&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281316780%3Fu%3D337c0e155359436b07fbf08f10e97554b14f8778%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Alelhy Yutzary Chacaltana Siguas contribution activity" />
-</picture>
-</p>
 
 <hr />
 

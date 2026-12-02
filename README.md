@@ -54,8 +54,8 @@
 
 <!--PROJECTS:START-->
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=abc-ale&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281316780%3Fu%3D5b6134ec670b72ce7ccb7ec982682db76ac754a9%26v%3D4&repos=abc-ale%2FCoockly%2Cabc-ale%2FGENLOGS-BACKEND%2Cabc-ale%2FGENLOGS-FRONTEND&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=abc-ale&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281316780%3Fu%3D5b6134ec670b72ce7ccb7ec982682db76ac754a9%26v%3D4&repos=abc-ale%2FCoockly%2Cabc-ale%2FGENLOGS-BACKEND%2Cabc-ale%2FGENLOGS-FRONTEND&v=recruiter-projects-1&mode=dark" width="100%" alt="Selected projects" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=abc-ale&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281316780%3Fu%3D5b6134ec670b72ce7ccb7ec982682db76ac754a9%26v%3D4&repos=abc-ale%2FCoockly%2Cabc-ale%2FGENLOGS-FRONTEND%2Cabc-ale%2FGENLOGS-BACKEND&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=abc-ale&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281316780%3Fu%3D5b6134ec670b72ce7ccb7ec982682db76ac754a9%26v%3D4&repos=abc-ale%2FCoockly%2Cabc-ale%2FGENLOGS-FRONTEND%2Cabc-ale%2FGENLOGS-BACKEND&v=recruiter-projects-1&mode=dark" width="100%" alt="Selected projects" />
 </picture>
 
 <table width="100%">
